@@ -1,0 +1,293 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\services\\slideshowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\services\\slideshowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\services\\thememanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\services\\thememanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\services\\localizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\services\\localizationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\services\\cardstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\services\\cardstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\models\\animationsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\models\\animationsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\ui\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\models\\cardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\models\\cardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\infoboardstudio\\resources\\strings.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\resources\\strings.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\infoboardstudio\\resources\\strings.bg.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\resources\\strings.bg.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\ui\\controls\\cardpreviewcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\ui\\controls\\cardpreviewcontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\ui\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\ui\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\ui\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\ui\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\ui\\aboutform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\ui\\aboutform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\resources\\strings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\resources\\strings.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|c:\\users\\valeri\\desktop\\university\\c# programming\\infoboardstudio\\infoboardstudio\\ui\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E49046-D471-4A74-8556-57A09EBEEC95}|InfoBoardStudio\\InfoBoardStudio.csproj|solutionrelative:infoboardstudio\\ui\\aboutform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\UI\\MainForm.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\UI\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\UI\\MainForm.cs",
+              "RelativeToolTip": "InfoBoardStudio\\UI\\MainForm.cs",
+              "ViewState": "AQIAAL0BAAAAAAAAAAApwNABAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:11:47.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LocalizationService.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Services\\LocalizationService.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\Services\\LocalizationService.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Services\\LocalizationService.cs",
+              "RelativeToolTip": "InfoBoardStudio\\Services\\LocalizationService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:56:04.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ThemeManager.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Services\\ThemeManager.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\Services\\ThemeManager.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Services\\ThemeManager.cs",
+              "RelativeToolTip": "InfoBoardStudio\\Services\\ThemeManager.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAowEYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:56:33.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AboutForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\UI\\AboutForm.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\UI\\AboutForm.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\UI\\AboutForm.cs [Design]",
+              "RelativeToolTip": "InfoBoardStudio\\UI\\AboutForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T18:11:35.086Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CardModel.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Models\\CardModel.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\Models\\CardModel.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Models\\CardModel.cs",
+              "RelativeToolTip": "InfoBoardStudio\\Models\\CardModel.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABUAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:52:08.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SlideshowService.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Services\\SlideshowService.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\Services\\SlideshowService.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Services\\SlideshowService.cs",
+              "RelativeToolTip": "InfoBoardStudio\\Services\\SlideshowService.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAA1wAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:56:23.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AboutForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\UI\\AboutForm.Designer.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\UI\\AboutForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\UI\\AboutForm.Designer.cs",
+              "RelativeToolTip": "InfoBoardStudio\\UI\\AboutForm.Designer.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAqwB8AAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:07:42.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AnimationSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Models\\AnimationSettings.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\Models\\AnimationSettings.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Models\\AnimationSettings.cs",
+              "RelativeToolTip": "InfoBoardStudio\\Models\\AnimationSettings.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:52:19.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CardStorageService.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Services\\CardStorageService.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\Services\\CardStorageService.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Services\\CardStorageService.cs",
+              "RelativeToolTip": "InfoBoardStudio\\Services\\CardStorageService.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABsAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:56:13.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Program.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\Program.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Program.cs",
+              "RelativeToolTip": "InfoBoardStudio\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:08:17.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CardPreviewControl.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\UI\\Controls\\CardPreviewControl.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\UI\\Controls\\CardPreviewControl.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\UI\\Controls\\CardPreviewControl.cs",
+              "RelativeToolTip": "InfoBoardStudio\\UI\\Controls\\CardPreviewControl.cs",
+              "ViewState": "AQIAALMAAAAAAAAAAAAQwOoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T16:58:09.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\UI\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\UI\\MainForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\UI\\MainForm.Designer.cs",
+              "RelativeToolTip": "InfoBoardStudio\\UI\\MainForm.Designer.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAqwCUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:04:58.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Strings.resx",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Resources\\Strings.resx",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\Resources\\Strings.resx",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Resources\\Strings.resx",
+              "RelativeToolTip": "InfoBoardStudio\\Resources\\Strings.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-16T17:54:17.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Strings.bg.resx",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Resources\\Strings.bg.resx",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\Resources\\Strings.bg.resx",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Resources\\Strings.bg.resx",
+              "RelativeToolTip": "InfoBoardStudio\\Resources\\Strings.bg.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-01-16T17:54:54.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AboutForm.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\UI\\AboutForm.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\UI\\AboutForm.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\UI\\AboutForm.cs",
+              "RelativeToolTip": "InfoBoardStudio\\UI\\AboutForm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAABiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:35:46.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Strings.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Resources\\Strings.Designer.cs",
+              "RelativeDocumentMoniker": "InfoBoardStudio\\Resources\\Strings.Designer.cs",
+              "ToolTip": "C:\\Users\\Valeri\\Desktop\\University\\C# programming\\InfoBoardStudio\\InfoBoardStudio\\Resources\\Strings.Designer.cs",
+              "RelativeToolTip": "InfoBoardStudio\\Resources\\Strings.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T17:54:56.569Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
